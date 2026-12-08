@@ -1,0 +1,42 @@
+# Secrets and certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.cer
+*.crt
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# NIQ-confidential inputs: Masterframes / codeframes never go into the repository
+Inputs/
+inputs/
+*.parquet
+*masterframe*.xlsx
+*codeframe*.xlsx
+*codeframe*.xls
+*masterframe*.xls
+
+# Runtime data (kept as empty folders)
+data/cache/*
+!data/cache/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+# Market settings saved by the app (per user / machine)
+data/profiles/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

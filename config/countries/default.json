@@ -1,0 +1,1585 @@
+{
+ "_comment": "Global, market-neutral settings. Words are grouped by LANGUAGE, never by country, so the same file serves any market. Market-specific choices (reporting unit, client columns, news languages tested in the app) are saved by the app to data/profiles/<ISO2>.json on the user's machine, not shipped with the code.",
+ "news_editions": [
+  "en"
+ ],
+ "country_aliases": [],
+ "admin_prefixes": [
+  "wilaya",
+  "province",
+  "provincia",
+  "prefecture",
+  "préfecture",
+  "region",
+  "región",
+  "région",
+  "regiao",
+  "district",
+  "distrito",
+  "department",
+  "departement",
+  "département",
+  "departamento",
+  "municipality",
+  "municipio",
+  "municipalité",
+  "commune",
+  "comuna",
+  "county",
+  "state",
+  "estado",
+  "governorate",
+  "muhafazah",
+  "mohafazat",
+  "kabupaten",
+  "kota",
+  "kecamatan",
+  "kelurahan",
+  "desa",
+  "il",
+  "ilce",
+  "city of",
+  "ciudad de",
+  "cidade de",
+  "ville de",
+  "arrondissement",
+  "borough",
+  "ward",
+  "tehsil",
+  "taluka",
+  "mandal",
+  "zila",
+  "parish",
+  "canton",
+  "oblast",
+  "raion",
+  "amphoe",
+  "changwat",
+  "barangay",
+  "provinsi",
+  "propinsi",
+  "kab",
+  "kotamadya",
+  "estado de",
+  "prefeitura de",
+  "alcaldia",
+  "departement de",
+  "daira",
+  "daïra",
+  "apc",
+  "commune de",
+  "wilaya d",
+  "wilaya de"
+ ],
+ "connector_words": [
+  "of",
+  "de",
+  "du",
+  "des",
+  "d",
+  "del",
+  "da",
+  "do",
+  "di",
+  "la",
+  "le",
+  "el",
+  "al"
+ ],
+ "admin_split_markers": [
+  "cercle",
+  "circle",
+  "caza",
+  "qada",
+  "sous-prefecture",
+  "subdistrict"
+ ],
+ "parenthetical_markers": [
+  "mun",
+  "mun.",
+  "arrond",
+  "arrond.",
+  "cr",
+  "c.r",
+  "cu",
+  "urban",
+  "rural",
+  "u",
+  "r"
+ ],
+ "internal_zone_words": [
+  "north",
+  "south",
+  "east",
+  "west",
+  "central",
+  "center",
+  "centre",
+  "rest",
+  "atlantic",
+  "nord",
+  "sud",
+  "est",
+  "ouest",
+  "norte",
+  "sur",
+  "este",
+  "oeste",
+  "zone",
+  "zona",
+  "area",
+  "region",
+  "cluster",
+  "other",
+  "others",
+  "remaining",
+  "upper",
+  "lower",
+  "middle",
+  "coastal",
+  "inland",
+  "metro",
+  "of",
+  "the",
+  "and"
+ ],
+ "ambiguous_places": [
+  "sale",
+  "tata",
+  "casa",
+  "medina",
+  "centre",
+  "center",
+  "central",
+  "station",
+  "market",
+  "port",
+  "garden",
+  "park",
+  "new town",
+  "old town",
+  "la",
+  "el",
+  "al",
+  "san",
+  "santa",
+  "capital",
+  "north",
+  "south",
+  "east",
+  "west",
+  "other",
+  "industrial area",
+  "downtown",
+  "city centre",
+  "city center"
+ ],
+ "city_aliases": {},
+ "transliteration_rules": [
+  [
+   "ouled",
+   "oulad"
+  ],
+  [
+   "beni",
+   "bni"
+  ],
+  [
+   "ain",
+   "aïn"
+  ],
+  [
+   "el ",
+   "al "
+  ],
+  [
+   "bordj",
+   "borj"
+  ],
+  [
+   "oued",
+   "wadi"
+  ],
+  [
+   "dj",
+   "j"
+  ],
+  [
+   "sidi",
+   "sid"
+  ],
+  [
+   "bni",
+   "beni"
+  ],
+  [
+   "oulad",
+   "ouled"
+  ],
+  [
+   "dar ",
+   "dar el "
+  ],
+  [
+   "ou ",
+   "o "
+  ]
+ ],
+ "institution_patterns": [
+  "bourse de {p}",
+  "{p} stock exchange",
+  "stock exchange of {p}",
+  "port de {p}",
+  "port of {p}",
+  "aeroport (?:de |d )?{p}",
+  "{p} airport",
+  "universite (?:de |d )?{p}",
+  "university of {p}",
+  "{p} university",
+  "fc {p}",
+  "{p} fc",
+  "{p} city fc",
+  "club de {p}",
+  "festival de {p}",
+  "{p} festival",
+  "{p} marathon",
+  "marathon de {p}",
+  "conference de {p}",
+  "{p} conference",
+  "forum de {p}",
+  "{p} forum",
+  "{p} finance city"
+ ],
+ "client_column_patterns": [
+  "custom",
+  "client",
+  "cci",
+  "coke",
+  "coca",
+  "pepsi",
+  "pci",
+  "jti",
+  "pmi",
+  "bat",
+  "henk",
+  "nestle",
+  "unilever",
+  "mondelez",
+  "sab",
+  "heineken",
+  "cfi",
+  "juhayna",
+  "beyti",
+  "pnp",
+  "shoprite",
+  "gis_pnp",
+  "gis_shoprite",
+  "gis_bat",
+  "new_bat",
+  "bat ",
+  "lesieur",
+  "savola",
+  "novartis",
+  "cp ",
+  "brasseries",
+  "oulmes",
+  "danone",
+  "novatis",
+  "colgate",
+  "reckitt",
+  "kraft",
+  "mars",
+  "ferrero",
+  "philip morris",
+  "imperial",
+  "japan tobacco",
+  "loreal",
+  "beiersdorf",
+  "kimberly",
+  "procter"
+ ],
+ "brand_aliases": {
+  "mcdonald s": [
+   "mcdonalds",
+   "mcdo"
+  ]
+ },
+ "event_terms": {
+  "en": [
+   "opening",
+   "opens",
+   "opened",
+   "inaugurates",
+   "launches",
+   "new store",
+   "new outlet",
+   "closure",
+   "closes",
+   "closed",
+   "shuts",
+   "bankruptcy",
+   "liquidation",
+   "expansion",
+   "expands",
+   "relocation",
+   "acquires",
+   "acquisition"
+  ],
+  "fr": [
+   "ouverture",
+   "ouvre",
+   "ouvrira",
+   "inaugure",
+   "inauguration",
+   "nouveau magasin",
+   "nouvelle enseigne",
+   "fermeture",
+   "ferme",
+   "fermera",
+   "faillite",
+   "liquidation",
+   "expansion",
+   "étend",
+   "extension",
+   "rachat",
+   "s'installe",
+   "implantation"
+  ],
+  "es": [
+   "apertura",
+   "abre",
+   "inaugura",
+   "nueva tienda",
+   "cierre",
+   "cierra",
+   "quiebra",
+   "expansión"
+  ],
+  "pt": [
+   "abertura",
+   "abre",
+   "inaugura",
+   "nova loja",
+   "fechamento",
+   "fecha",
+   "falência",
+   "expansão"
+  ],
+  "ar": [
+   "افتتاح",
+   "تدشين",
+   "إغلاق",
+   "متجر جديد",
+   "توسع",
+   "إفلاس"
+  ]
+ },
+ "structural_terms": {
+  "en": [
+   "municipal market",
+   "trader relocation",
+   "shopping centre",
+   "shopping mall",
+   "informal trade",
+   "street vendors"
+  ],
+  "fr": [
+   "marché municipal",
+   "relogement des commerçants",
+   "centre commercial",
+   "commerce informel",
+   "zone commerciale",
+   "marchands ambulants"
+  ],
+  "es": [
+   "mercado municipal",
+   "centro comercial",
+   "comercio informal",
+   "vendedores ambulantes"
+  ],
+  "pt": [
+   "mercado municipal",
+   "centro comercial",
+   "comércio informal",
+   "vendedores ambulantes"
+  ],
+  "ar": [
+   "السوق البلدي",
+   "المركز التجاري",
+   "التجارة غير المهيكلة",
+   "الباعة الجائلين"
+  ]
+ },
+ "corporate_terms": [
+  "bourse",
+  "stock exchange",
+  "ipo",
+  "introduction en bourse",
+  "shares",
+  "actions",
+  "actionnaires",
+  "shareholders",
+  "dividende",
+  "dividend",
+  "chiffre d affaires",
+  "revenue",
+  "résultats",
+  "results",
+  "earnings",
+  "bénéfice",
+  "profit",
+  "visa de l ammc",
+  "ammc",
+  "cotation",
+  "listing",
+  "obligataire",
+  "bond"
+ ],
+ "format_terms": {
+  "hypermarket": {
+   "en": [
+    "hypermarket"
+   ],
+   "fr": [
+    "hypermarché",
+    "grande surface"
+   ],
+   "es": [
+    "hipermercado"
+   ],
+   "pt": [
+    "hipermercado"
+   ],
+   "ar": [
+    "هايبر ماركت",
+    "هايبرماركت"
+   ],
+   "hi": [
+    "हाइपरमार्केट"
+   ]
+  },
+  "supermarket": {
+   "en": [
+    "supermarket",
+    "modern trade"
+   ],
+   "fr": [
+    "supermarché",
+    "Supermarché",
+    "grande surface"
+   ],
+   "es": [
+    "supermercado"
+   ],
+   "pt": [
+    "supermercado"
+   ],
+   "ar": [
+    "سوبر ماركت",
+    "سوبرماركت",
+    "متجر كبير",
+    "مساحة تجارية كبرى"
+   ],
+   "hi": [
+    "सुपरमार्केट"
+   ]
+  },
+  "minimarket": {
+   "en": [
+    "minimarket",
+    "convenience store"
+   ],
+   "fr": [
+    "supérette",
+    "minimarket"
+   ],
+   "es": [
+    "minimercado",
+    "autoservicio"
+   ],
+   "pt": [
+    "minimercado"
+   ],
+   "ar": [
+    "سوبيريت",
+    "سوبيرات",
+    "ميني ماركت"
+   ]
+  },
+  "grocery": {
+   "en": [
+    "grocery",
+    "corner shop",
+    "baqala",
+    "kirana",
+    "kirana store",
+    "provision store",
+    "general store",
+    "mom-and-pop store",
+    "duka",
+    "kiosk",
+    "mama mboga",
+    "provision shop",
+    "mini mart",
+    "spaza shop",
+    "spaza",
+    "tuck shop",
+    "general dealer"
+   ],
+   "fr": [
+    "épicerie",
+    "Épicerie",
+    "Magasin général",
+    "magasin de village",
+    "alimentation générale",
+    "hanout"
+   ],
+   "es": [
+    "tienda de abarrotes",
+    "bodega",
+    "colmado"
+   ],
+   "pt": [
+    "mercearia"
+   ],
+   "ar": [
+    "بقالة",
+    "متجر صغير",
+    "متجر عام",
+    "تموينات",
+    "محل المواد الغذائية",
+    "حانوت",
+    "سوبر ماركت صغير",
+    "كشك",
+    "دكانة",
+    "دكان",
+    "مول الحانوت"
+   ],
+   "hi": [
+    "किराना",
+    "किराना दुकान",
+    "परचून"
+   ]
+  },
+  "pharmacy": {
+   "en": [
+    "pharmacy",
+    "drugstore",
+    "chemist",
+    "medical store",
+    "chemist shop"
+   ],
+   "fr": [
+    "pharmacie",
+    "Pharmacie"
+   ],
+   "es": [
+    "farmacia"
+   ],
+   "pt": [
+    "farmácia"
+   ],
+   "ar": [
+    "صيدلية"
+   ],
+   "hi": [
+    "दवा की दुकान",
+    "मेडिकल स्टोर"
+   ]
+  },
+  "para pharmac": {
+   "en": [
+    "parapharmacy"
+   ],
+   "fr": [
+    "parapharmacie",
+    "Droguerie",
+    "produits d'entretien"
+   ],
+   "es": [
+    "parafarmacia"
+   ],
+   "pt": [
+    "parafarmácia"
+   ],
+   "ar": [
+    "شبه صيدلية",
+    "متجر أدوات النظافة الشخصية والتجميل"
+   ]
+  },
+  "perfum": {
+   "en": [
+    "perfumery",
+    "cosmetics store"
+   ],
+   "fr": [
+    "parfumerie",
+    "cosmétiques",
+    "Parfumerie",
+    "Magasin de cosmétiques",
+    "vente de cosmétiques"
+   ],
+   "es": [
+    "perfumería"
+   ],
+   "pt": [
+    "perfumaria"
+   ],
+   "ar": [
+    "عطور",
+    "متجر عطور",
+    "متجر مستحضرات التجميل"
+   ]
+  },
+  "dairy": {
+   "en": [
+    "dairy shop",
+    "dairy booth",
+    "milk parlour"
+   ],
+   "fr": [
+    "crémerie",
+    "laiterie",
+    "Crèmerie",
+    "mahlaba"
+   ],
+   "es": [
+    "lechería"
+   ],
+   "pt": [
+    "laticínios"
+   ],
+   "ar": [
+    "محلبة",
+    "متجر الألبان"
+   ],
+   "hi": [
+    "डेयरी"
+   ]
+  },
+  "dried fruit": {
+   "en": [
+    "dried fruit shop"
+   ],
+   "fr": [
+    "fruits secs"
+   ],
+   "es": [
+    "frutos secos"
+   ],
+   "pt": [
+    "frutos secos"
+   ],
+   "ar": [
+    "الفواكه الجافة"
+   ]
+  },
+  "kiosk": {
+   "en": [
+    "kiosk",
+    "paan shop",
+    "tuck shop"
+   ],
+   "fr": [
+    "kiosque",
+    "Kiosque"
+   ],
+   "es": [
+    "quiosco"
+   ],
+   "pt": [
+    "quiosque"
+   ],
+   "ar": [
+    "كشك"
+   ],
+   "hi": [
+    "पान की दुकान"
+   ]
+  },
+  "bakery": {
+   "en": [
+    "bakery"
+   ],
+   "fr": [
+    "boulangerie",
+    "pâtisserie",
+    "Boulangerie"
+   ],
+   "es": [
+    "panadería"
+   ],
+   "pt": [
+    "padaria"
+   ],
+   "ar": [
+    "مخبزة",
+    "مخبز"
+   ]
+  },
+  "restaurant": {
+   "en": [
+    "restaurant"
+   ],
+   "fr": [
+    "restaurant",
+    "Restaurant"
+   ],
+   "es": [
+    "restaurante"
+   ],
+   "pt": [
+    "restaurante"
+   ],
+   "ar": [
+    "مطعم"
+   ]
+  },
+  "fast food": {
+   "en": [
+    "fast food"
+   ],
+   "fr": [
+    "fast-food",
+    "restauration rapide",
+    "Restauration rapide",
+    "fast food",
+    "service au comptoir",
+    "vente à emporter"
+   ],
+   "es": [
+    "comida rápida"
+   ],
+   "pt": [
+    "fast food"
+   ],
+   "ar": [
+    "الوجبات السريعة",
+    "وجبات سريعة",
+    "مأكولات سريعة"
+   ]
+  },
+  "cafeteria": {
+   "en": [
+    "cafe",
+    "coffee shop"
+   ],
+   "fr": [
+    "café",
+    "cafétéria",
+    "Café",
+    "salon de thé"
+   ],
+   "es": [
+    "cafetería"
+   ],
+   "pt": [
+    "cafeteria"
+   ],
+   "ar": [
+    "مقهى"
+   ]
+  },
+  "tobacco": {
+   "en": [
+    "tobacconist"
+   ],
+   "fr": [
+    "bureau de tabac",
+    "buraliste",
+    "Bureau de tabac"
+   ],
+   "es": [
+    "estanco"
+   ],
+   "pt": [
+    "tabacaria"
+   ],
+   "ar": [
+    "بائع التبغ",
+    "محل بيع التبغ"
+   ]
+  },
+  "wholesaler": {
+   "en": [
+    "wholesaler",
+    "cash and carry",
+    "distributor",
+    "open market",
+    "wholesale market"
+   ],
+   "fr": [
+    "grossiste",
+    "Commerce de gros"
+   ],
+   "es": [
+    "mayorista"
+   ],
+   "pt": [
+    "atacadista"
+   ],
+   "ar": [
+    "تاجر الجملة",
+    "متجر بيع بالجملة",
+    "محل بيع بالجملة"
+   ],
+   "hi": [
+    "थोक विक्रेता",
+    "थोक"
+   ]
+  },
+  "semi wholesaler": {
+   "en": [
+    "semi-wholesaler"
+   ],
+   "fr": [
+    "demi-gros",
+    "semi-grossiste"
+   ],
+   "es": [
+    "semi mayorista"
+   ],
+   "pt": [
+    "semi atacadista"
+   ],
+   "ar": [
+    "نصف الجملة"
+   ]
+  },
+  "spice": {
+   "en": [
+    "spice shop"
+   ],
+   "fr": [
+    "épices",
+    "attar"
+   ],
+   "es": [
+    "especias"
+   ],
+   "pt": [
+    "especiarias"
+   ],
+   "ar": [
+    "عطار"
+   ]
+  },
+  "petrol": {
+   "en": [
+    "petrol station",
+    "gas station"
+   ],
+   "fr": [
+    "station-service",
+    "Station-service",
+    "station service",
+    "station de carburant",
+    "station-essence"
+   ],
+   "es": [
+    "gasolinera"
+   ],
+   "pt": [
+    "posto de gasolina"
+   ],
+   "ar": [
+    "محطة الوقود",
+    "محطة وقود",
+    "محطة بترول",
+    "محطة غاز"
+   ]
+  },
+  "phone": {
+   "en": [
+    "phone shop"
+   ],
+   "fr": [
+    "téléboutique",
+    "Magasin de téléphonie mobile"
+   ],
+   "es": [
+    "locutorio"
+   ],
+   "pt": [
+    "loja de telefone"
+   ],
+   "ar": [
+    "مخدع هاتفي",
+    "محل بيع هواتف"
+   ]
+  },
+  "auto spare": {
+   "en": [
+    "auto parts"
+   ],
+   "fr": [
+    "pièces auto",
+    "pièces de rechange",
+    "Magasin de pièces automobiles"
+   ],
+   "es": [
+    "repuestos"
+   ],
+   "pt": [
+    "autopeças"
+   ],
+   "ar": [
+    "قطع الغيار",
+    "محل قطع غيار السيارة"
+   ]
+  },
+  "stationar": {
+   "en": [
+    "stationery",
+    "bookshop"
+   ],
+   "fr": [
+    "librairie",
+    "papeterie",
+    "Papeterie",
+    "Librairie"
+   ],
+   "es": [
+    "papelería",
+    "librería"
+   ],
+   "pt": [
+    "papelaria",
+    "livraria"
+   ],
+   "ar": [
+    "مكتبة",
+    "متجر قرطاسية و أدوات مكتبية",
+    "بائع كتب",
+    "متجر كتب",
+    "محل بيع كتب"
+   ]
+  },
+  "household": {
+   "en": [
+    "household goods shop"
+   ],
+   "fr": [
+    "droguerie"
+   ],
+   "es": [
+    "droguería"
+   ],
+   "pt": [
+    "drogaria"
+   ],
+   "ar": [
+    "مواد التنظيف"
+   ]
+  },
+  "cooperative": {
+   "en": [
+    "cooperative store"
+   ],
+   "fr": [
+    "coopérative"
+   ],
+   "es": [
+    "cooperativa"
+   ],
+   "pt": [
+    "cooperativa"
+   ],
+   "ar": [
+    "تعاونية"
+   ]
+  },
+  "baby": {
+   "en": [
+    "baby store"
+   ],
+   "fr": [
+    "magasin bébé",
+    "puériculture",
+    "Magasin de produits pour bébés",
+    "magasin de puériculture"
+   ],
+   "es": [
+    "tienda de bebés"
+   ],
+   "pt": [
+    "loja de bebê"
+   ],
+   "ar": [
+    "مستلزمات الأطفال",
+    "متجر مستلزمات الأطفال",
+    "متجر سلع الأطفال"
+   ]
+  },
+  "night club": {
+   "en": [
+    "night club"
+   ],
+   "fr": [
+    "discothèque",
+    "boîte de nuit"
+   ],
+   "es": [
+    "discoteca"
+   ],
+   "pt": [
+    "boate"
+   ],
+   "ar": [
+    "ملهى ليلي"
+   ]
+  },
+  "shisha": {
+   "en": [
+    "shisha lounge"
+   ],
+   "fr": [
+    "chicha"
+   ],
+   "es": [
+    "cachimbería"
+   ],
+   "pt": [
+    "tabacaria narguilé"
+   ],
+   "ar": [
+    "شيشة"
+   ]
+  },
+  "patisserie": {
+   "en": [
+    "patisserie"
+   ],
+   "fr": [
+    "pâtisserie",
+    "Pâtisserie"
+   ],
+   "es": [
+    "pastelería"
+   ],
+   "pt": [
+    "confeitaria"
+   ],
+   "ar": [
+    "حلويات",
+    "متجر حلويات",
+    "متجر الحلويات"
+   ]
+  },
+  "5 dhs": {
+   "fr": [
+    "magasin 5 dirhams",
+    "5 DH"
+   ],
+   "ar": [
+    "5 دراهم"
+   ]
+  }
+ },
+ "channel_terms": {
+  "Modern trade": {
+   "en": [
+    "modern retail",
+    "supermarket chain",
+    "retail chain",
+    "modern trade",
+    "organised retail",
+    "quick commerce"
+   ],
+   "fr": [
+    "grande distribution",
+    "grandes surfaces",
+    "distribution moderne"
+   ],
+   "es": [
+    "gran distribución",
+    "cadena de supermercados"
+   ],
+   "pt": [
+    "grande distribuição",
+    "rede de supermercados"
+   ],
+   "ar": [
+    "المساحات التجارية الكبرى",
+    "التوزيع العصري"
+   ],
+   "hi": [
+    "संगठित खुदरा"
+   ]
+  },
+  "Traditional grocery": {
+   "en": [
+    "traditional trade",
+    "small retailers",
+    "neighbourhood shops",
+    "baqalas",
+    "groceries",
+    "small shops",
+    "kirana",
+    "kirana stores",
+    "general trade",
+    "dukas",
+    "kiosks",
+    "informal traders",
+    "open market",
+    "market traders",
+    "provision stores",
+    "spaza shops",
+    "township economy"
+   ],
+   "fr": [
+    "épicerie",
+    "commerce de proximité",
+    "petits commerçants",
+    "alimentation générale",
+    "hanout"
+   ],
+   "es": [
+    "tiendas de barrio",
+    "comercio tradicional"
+   ],
+   "pt": [
+    "comércio tradicional",
+    "mercearias"
+   ],
+   "ar": [
+    "تجارة القرب",
+    "البقال",
+    "البقالات",
+    "المحلات التجارية",
+    "مول الحانوت"
+   ],
+   "hi": [
+    "किराना दुकानें"
+   ]
+  },
+  "Health & beauty": {
+   "en": [
+    "pharmacy",
+    "pharmacies"
+   ],
+   "fr": [
+    "pharmacie",
+    "parapharmacie",
+    "pharmaciens"
+   ],
+   "es": [
+    "farmacias"
+   ],
+   "pt": [
+    "farmácias"
+   ],
+   "ar": [
+    "صيدلية",
+    "الصيادلة"
+   ]
+  },
+  "Food service": {
+   "en": [
+    "restaurant",
+    "fast food",
+    "cafe"
+   ],
+   "fr": [
+    "restaurant",
+    "fast-food",
+    "café"
+   ],
+   "es": [
+    "restaurantes",
+    "comida rápida"
+   ],
+   "pt": [
+    "restaurantes",
+    "lanchonete"
+   ],
+   "ar": [
+    "مطعم",
+    "مقهى"
+   ]
+  },
+  "Wholesale": {
+   "en": [
+    "wholesale",
+    "wholesaler"
+   ],
+   "fr": [
+    "grossiste",
+    "marché de gros"
+   ],
+   "es": [
+    "mayorista",
+    "mercado mayorista"
+   ],
+   "pt": [
+    "atacado",
+    "atacadista"
+   ],
+   "ar": [
+    "سوق الجملة"
+   ]
+  },
+  "Other specialist": {
+   "en": [
+    "petrol station",
+    "tobacconist"
+   ],
+   "fr": [
+    "station-service",
+    "bureau de tabac"
+   ],
+   "es": [
+    "gasolinera",
+    "estanco"
+   ],
+   "pt": [
+    "posto de gasolina",
+    "tabacaria"
+   ],
+   "ar": [
+    "محطة الوقود"
+   ]
+  }
+ },
+ "retail_terms": {
+  "en": [
+   "store",
+   "shop",
+   "retailer",
+   "retail chain",
+   "outlet"
+  ],
+  "fr": [
+   "magasin",
+   "enseigne",
+   "grande distribution",
+   "commerce de détail",
+   "point de vente"
+  ],
+  "es": [
+   "tienda",
+   "cadena",
+   "punto de venta"
+  ],
+  "pt": [
+   "loja",
+   "rede varejista",
+   "ponto de venda"
+  ],
+  "ar": [
+   "متجر",
+   "محل"
+  ]
+ },
+ "generic_place_words": [
+  "hay",
+  "quartier",
+  "rue",
+  "street",
+  "st",
+  "road",
+  "rd",
+  "avenue",
+  "av",
+  "boulevard",
+  "bd",
+  "lycee",
+  "ecole",
+  "school",
+  "college",
+  "medina",
+  "douar",
+  "village",
+  "centre",
+  "center",
+  "residence",
+  "cite",
+  "lotissement",
+  "bloc",
+  "block",
+  "secteur",
+  "sector",
+  "zone",
+  "ancien",
+  "ancienne",
+  "nouveau",
+  "nouvelle",
+  "jadid",
+  "jadida",
+  "habitat",
+  "souq",
+  "souk",
+  "market",
+  "marche",
+  "route",
+  "derb",
+  "colonia",
+  "barrio",
+  "kampung",
+  "jalan",
+  "gang",
+  "rt",
+  "rw",
+  "phase",
+  "extension",
+  "ext",
+  "lot",
+  "plot",
+  "camp",
+  "quarter",
+  "new",
+  "old",
+  "i",
+  "ii",
+  "iii",
+  "iv",
+  "v"
+ ],
+ "name_list_words": [
+  "municipalities",
+  "municipality",
+  "communes",
+  "commune",
+  "including",
+  "incl",
+  "of",
+  "de",
+  "des"
+ ],
+ "non_public_units": [],
+ "estate_words": [
+  "logements",
+  "logement",
+  "lotissement",
+  "cite",
+  "residence",
+  "hay",
+  "quartier",
+  "bloc",
+  "immeuble",
+  "villas",
+  "lgts",
+  "lots",
+  "housing",
+  "estate",
+  "colonia",
+  "conjunto"
+ ],
+ "trade_terms": {
+  "en": [
+   "traders",
+   "trade register",
+   "business registrations",
+   "shop licences",
+   "trade licence",
+   "commercial registration",
+   "chamber of commerce",
+   "shop licence",
+   "Shops and Establishments",
+   "GST registration",
+   "single business permit",
+   "county permit",
+   "market traders",
+   "traders association",
+   "CAC registration",
+   "trading licence",
+   "informal traders",
+   "spaza shop registration"
+  ],
+  "fr": [
+   "commerçants",
+   "registre de commerce",
+   "ouverture de commerces",
+   "marché de proximité",
+   "CNRC",
+   "registre du commerce",
+   "commerçants inscrits"
+  ],
+  "es": [
+   "comerciantes",
+   "registro mercantil",
+   "licencias comerciales"
+  ],
+  "pt": [
+   "comerciantes",
+   "registro comercial",
+   "alvarás"
+  ],
+  "ar": [
+   "التجار",
+   "السجل التجاري",
+   "المحلات التجارية",
+   "سوق جواري",
+   "رخصة تجارية",
+   "المركز الوطني للسجل التجاري",
+   "التجار المسجلين",
+   "رخصة مهن",
+   "الغرفة التجارية"
+  ],
+  "hi": [
+   "व्यापारी"
+  ]
+ },
+ "format_synonyms": {
+  "kirana": "grocery",
+  "provision": "grocery",
+  "general store": "grocery",
+  "baqala": "grocery",
+  "bakala": "grocery",
+  "spaza": "grocery",
+  "duka": "grocery",
+  "epicerie": "grocery",
+  "hanout": "grocery",
+  "tamween": "grocery",
+  "sari-sari": "grocery",
+  "warung": "grocery",
+  "chemist": "pharmacy",
+  "drug": "pharmacy",
+  "medical store": "pharmacy",
+  "parapharm": "para pharmac",
+  "dispensary": "pharmacy",
+  "superette": "minimarket",
+  "mini mart": "minimarket",
+  "minimart": "minimarket",
+  "convenience": "minimarket",
+  "forecourt": "petrol",
+  "fuel": "petrol",
+  "gas station": "petrol",
+  "service station": "petrol",
+  "tabac": "tobacco",
+  "paan": "kiosk",
+  "cash and carry": "wholesaler",
+  "cash & carry": "wholesaler",
+  "grocer": "grocery",
+  "hyper market": "hypermarket",
+  "super market": "supermarket",
+  "mini market": "minimarket",
+  "self service": "minimarket",
+  "co op": "cooperative",
+  "co operative": "cooperative",
+  "coop": "cooperative",
+  "jirak": "tobacco",
+  "confectioner": "patisserie",
+  "roaster": "dried fruit",
+  "nut shop": "dried fruit",
+  "snack": "fast food",
+  "sandwicherie": "fast food",
+  "broast": "fast food",
+  "hawker": "kiosk",
+  "droguerie": "household",
+  "detergent": "household",
+  "coffee": "cafeteria",
+  "tea shop": "cafeteria"
+ },
+ "direction_terms": {
+  "opening": {
+   "en": [
+    "open",
+    "opens",
+    "opened",
+    "opening",
+    "inaugurat",
+    "launch",
+    "new store",
+    "new outlet",
+    "new branch",
+    "expansion",
+    "expands"
+   ],
+   "fr": [
+    "ouvre",
+    "ouvert",
+    "ouverture",
+    "inaugur",
+    "nouveau magasin",
+    "nouvelle enseigne",
+    "implantation",
+    "s'installe",
+    "expansion"
+   ],
+   "ar": [
+    "افتتاح",
+    "يفتتح",
+    "افتتحت",
+    "افتتح",
+    "فرع جديد",
+    "تدشين",
+    "توسع"
+   ],
+   "hi": [
+    "उद्घाटन",
+    "नया स्टोर",
+    "खुला",
+    "खोला"
+   ]
+  },
+  "closure": {
+   "en": [
+    "close",
+    "closes",
+    "closed",
+    "closure",
+    "shut",
+    "shuts",
+    "bankrupt",
+    "liquidat",
+    "exit",
+    "withdraw"
+   ],
+   "fr": [
+    "ferme",
+    "fermé",
+    "fermeture",
+    "faillite",
+    "liquidation",
+    "retrait",
+    "quitte"
+   ],
+   "ar": [
+    "إغلاق",
+    "اغلاق",
+    "يغلق",
+    "أغلق",
+    "إفلاس",
+    "تصفية",
+    "انسحاب"
+   ],
+   "hi": [
+    "बंद",
+    "दिवालिया"
+   ]
+  }
+ },
+ "ignore_column_patterns": [
+  "comment",
+  "remark",
+  "note",
+  "check",
+  "marker",
+  "priority",
+  "empty",
+  "flag",
+  "wave",
+  "feasibility",
+  "confirmed",
+  "objectid",
+  "distance",
+  "sub divide",
+  "subdivide",
+  "mapping",
+  "nielsen",
+  "stores_found",
+  "old ",
+  "res ",
+  "rres ",
+  "prg "
+ ],
+ "parenthetical_drop_words": [
+  "previously",
+  "formerly",
+  "as per",
+  "p5 design",
+  "include",
+  "includes"
+ ]
+}
