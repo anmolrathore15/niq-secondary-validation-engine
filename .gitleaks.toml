@@ -1,0 +1,8 @@
+title = "niq-secondary-validation-engine"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "The example settings file holds empty placeholders, no real keys"
+paths = ['''^\.env\.example$''']
