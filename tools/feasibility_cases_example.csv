@@ -1,0 +1,12 @@
+case_id,country_iso2,unit,otype,start,end,expected_direction,places,masterframe,unit_column,definitions
+MA01,MA,Casablanca,Supermarket,2025-01-01,2025-12-31,up,Casablanca;Mohammedia;Ain Sebaa;Sidi Maarouf,,,
+MA02,MA,Rabat,Supermarket,2025-01-01,2025-12-31,up,Rabat;Salé;Témara,,,
+MA03,MA,Marrakech,Pharmacy,2025-01-01,2025-12-31,up,Marrakech;Guéliz,,,
+MA04,MA,Tanger,Hypermarket,2025-01-01,2025-12-31,up,Tanger;Tétouan,,,
+MA05,MA,Errachidia,Supermarket,2025-01-01,2025-12-31,none,Errachidia;Erfoud,,,
+DZ01,DZ,Alger,Supermarket,2025-01-01,2025-12-31,up,Alger;Bab Ezzouar;Cheraga,,,
+DZ02,DZ,Oran,Supermarket,2025-01-01,2025-12-31,up,Oran;Es Senia,,,
+SA01,SA,Riyadh,Supermarket,2025-01-01,2025-12-31,up,Riyadh;Diriyah,,,
+SA02,SA,Jeddah,Pharmacy,2025-01-01,2025-12-31,up,Jeddah,,,
+IN01,IN,Gujarat,Supermarket,2025-01-01,2025-12-31,up,Ahmedabad;Surat;Vadodara,,,
+IN02,IN,Maharashtra,Pharmacy,2025-01-01,2025-12-31,up,Mumbai;Pune,,,

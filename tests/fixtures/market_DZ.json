@@ -1,0 +1,232 @@
+{
+ "_comment": "TEST DATA ONLY: example of settings a user could save for market DZ (data/profiles/DZ.json). Not shipped as config.",
+ "name": "Algeria",
+ "iso2": "DZ",
+ "iso3": "DZA",
+ "news_editions": [
+  "fr",
+  "ar"
+ ],
+ "news_country": "DZ",
+ "country_aliases": [
+  "Algeria",
+  "Algérie",
+  "algérien",
+  "algérienne",
+  "algériens",
+  "الجزائر"
+ ],
+ "admin_prefixes": [
+  "daira",
+  "daïra",
+  "apc",
+  "commune de",
+  "wilaya d",
+  "wilaya de"
+ ],
+ "ambiguous_places": [
+  "mascara",
+  "bougie",
+  "medea",
+  "el kala",
+  "bab",
+  "souk"
+ ],
+ "transliteration_rules": [
+  [
+   "ouled",
+   "oulad"
+  ],
+  [
+   "beni",
+   "bni"
+  ],
+  [
+   "ain",
+   "aïn"
+  ],
+  [
+   "el ",
+   "al "
+  ],
+  [
+   "bordj",
+   "borj"
+  ],
+  [
+   "oued",
+   "wadi"
+  ],
+  [
+   "dj",
+   "j"
+  ],
+  [
+   "sidi",
+   "sid"
+  ]
+ ],
+ "institution_patterns": [
+  "(?:mc|usm|es|cs|jsm|mo|asm|wa|crb|nca|ja|rc) {p}",
+  "bourse d {p}",
+  "cosob"
+ ],
+ "corporate_terms": [
+  "cosob",
+  "bourse d alger"
+ ],
+ "city_aliases": {
+  "alger": [
+   "Alger",
+   "Algiers",
+   "El Djazaïr",
+   "الجزائر العاصمة"
+  ],
+  "oran": [
+   "Oran",
+   "Wahran",
+   "وهران"
+  ],
+  "constantine": [
+   "Constantine",
+   "قسنطينة"
+  ],
+  "annaba": [
+   "Annaba",
+   "عنابة"
+  ],
+  "blida": [
+   "Blida",
+   "البليدة"
+  ],
+  "setif": [
+   "Sétif",
+   "سطيف"
+  ],
+  "batna": [
+   "Batna",
+   "باتنة"
+  ],
+  "tlemcen": [
+   "Tlemcen",
+   "تلمسان"
+  ],
+  "bejaia": [
+   "Béjaïa",
+   "Bejaia",
+   "بجاية"
+  ],
+  "tizi ouzou": [
+   "Tizi Ouzou",
+   "تيزي وزو"
+  ],
+  "djelfa": [
+   "Djelfa",
+   "الجلفة"
+  ],
+  "biskra": [
+   "Biskra",
+   "بسكرة"
+  ],
+  "chlef": [
+   "Chlef",
+   "الشلف"
+  ],
+  "sidi bel abbes": [
+   "Sidi Bel Abbès",
+   "سيدي بلعباس"
+  ],
+  "mostaganem": [
+   "Mostaganem",
+   "مستغانم"
+  ],
+  "skikda": [
+   "Skikda",
+   "سكيكدة"
+  ],
+  "ouargla": [
+   "Ouargla",
+   "ورقلة"
+  ],
+  "tiaret": [
+   "Tiaret",
+   "تيارت"
+  ],
+  "boumerdes": [
+   "Boumerdès",
+   "بومرداس"
+  ],
+  "tipaza": [
+   "Tipaza",
+   "تيبازة"
+  ],
+  "el oued": [
+   "El Oued",
+   "الوادي"
+  ],
+  "bordj bou arreridj": [
+   "Bordj Bou Arréridj",
+   "برج بوعريريج"
+  ],
+  "ghardaia": [
+   "Ghardaïa",
+   "غرداية"
+  ],
+  "jijel": [
+   "Jijel",
+   "جيجل"
+  ],
+  "bouira": [
+   "Bouira",
+   "البويرة"
+  ]
+ },
+ "format_terms": {
+  "grocery": {
+   "fr": [
+    "épicerie",
+    "alimentation générale"
+   ],
+   "ar": [
+    "محل المواد الغذائية",
+    "حانوت"
+   ]
+  },
+  "supermarket": {
+   "fr": [
+    "supermarché",
+    "grande surface"
+   ],
+   "ar": [
+    "مساحة تجارية كبرى"
+   ]
+  },
+  "minimarket": {
+   "fr": [
+    "supérette"
+   ],
+   "ar": [
+    "سوبيرات"
+   ]
+  }
+ },
+ "channel_terms": {
+  "Traditional grocery": {
+   "fr": [
+    "commerce de proximité",
+    "alimentation générale"
+   ]
+  }
+ },
+ "trade_terms": {
+  "fr": [
+   "CNRC",
+   "registre du commerce",
+   "commerçants inscrits"
+  ],
+  "ar": [
+   "المركز الوطني للسجل التجاري",
+   "التجار المسجلين"
+  ]
+ }
+}

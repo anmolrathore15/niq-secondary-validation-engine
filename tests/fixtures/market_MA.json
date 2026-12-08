@@ -1,0 +1,280 @@
+{
+ "_comment": "TEST DATA ONLY: example of settings a user could save for market MA (data/profiles/MA.json). Not shipped as config.",
+ "name": "Morocco",
+ "iso2": "MA",
+ "iso3": "MAR",
+ "news_editions": [
+  "fr",
+  "ar"
+ ],
+ "country_aliases": [
+  "Morocco",
+  "Maroc",
+  "marocain",
+  "marocaine",
+  "marocains",
+  "المغرب"
+ ],
+ "ambiguous_places": [
+  "jbala",
+  "agdal",
+  "saka",
+  "bourd"
+ ],
+ "name_source_columns": [
+  "JTI Commune updated"
+ ],
+ "client_column_patterns": [
+  "pci",
+  "jti",
+  "mondelez",
+  "bat ",
+  "unilever",
+  "lesieur",
+  "savola",
+  "novartis",
+  "cci",
+  "cp ",
+  "brasseries",
+  "oulmes",
+  "danone"
+ ],
+ "transliteration_rules": [
+  [
+   "bni",
+   "beni"
+  ],
+  [
+   "oulad",
+   "ouled"
+  ],
+  [
+   "ain",
+   "aïn"
+  ],
+  [
+   "el ",
+   "al "
+  ],
+  [
+   "sidi",
+   "sid"
+  ],
+  [
+   "dar ",
+   "dar el "
+  ],
+  [
+   "ou ",
+   "o "
+  ]
+ ],
+ "institution_patterns": [
+  "raja (?:de )?{p}",
+  "wydad (?:de )?{p}",
+  "(?:moghreb|maghreb) (?:de )?{p}",
+  "{p} settat"
+ ],
+ "city_aliases": {
+  "casablanca": [
+   "Casablanca",
+   "Dar El Beida",
+   "الدار البيضاء"
+  ],
+  "grand casablanca": [
+   "Grand Casablanca"
+  ],
+  "rabat": [
+   "Rabat",
+   "الرباط"
+  ],
+  "sale": [
+   "Salé",
+   "سلا"
+  ],
+  "rabat sale": [
+   "Rabat",
+   "Salé"
+  ],
+  "tanger": [
+   "Tanger",
+   "Tangier",
+   "Tanja",
+   "طنجة"
+  ],
+  "tetouan": [
+   "Tétouan",
+   "تطوان"
+  ],
+  "fes": [
+   "Fès",
+   "Fez",
+   "فاس"
+  ],
+  "meknes": [
+   "Meknès",
+   "مكناس"
+  ],
+  "marrakech": [
+   "Marrakech",
+   "Marrakesh",
+   "مراكش"
+  ],
+  "agadir": [
+   "Agadir",
+   "أكادير"
+  ],
+  "oujda": [
+   "Oujda",
+   "وجدة"
+  ],
+  "kenitra": [
+   "Kénitra",
+   "القنيطرة"
+  ],
+  "el jadida": [
+   "El Jadida",
+   "الجديدة"
+  ],
+  "safi": [
+   "Safi",
+   "آسفي"
+  ],
+  "beni mellal": [
+   "Béni Mellal",
+   "بني ملال"
+  ],
+  "nador": [
+   "Nador",
+   "الناظور"
+  ],
+  "mohammedia": [
+   "Mohammedia",
+   "المحمدية"
+  ],
+  "temara": [
+   "Témara",
+   "تمارة"
+  ],
+  "khouribga": [
+   "Khouribga",
+   "خريبكة"
+  ],
+  "settat": [
+   "Settat",
+   "سطات"
+  ],
+  "larache": [
+   "Larache",
+   "العرائش"
+  ],
+  "al hoceima": [
+   "Al Hoceïma",
+   "الحسيمة"
+  ],
+  "taza": [
+   "Taza",
+   "تازة"
+  ],
+  "essaouira": [
+   "Essaouira",
+   "الصويرة"
+  ],
+  "errachidia": [
+   "Errachidia",
+   "الرشيدية"
+  ],
+  "ouarzazate": [
+   "Ouarzazate",
+   "ورزازات"
+  ],
+  "khemisset": [
+   "Khémisset",
+   "الخميسات"
+  ],
+  "berkane": [
+   "Berkane",
+   "بركان"
+  ],
+  "inezgane": [
+   "Inezgane",
+   "إنزكان"
+  ],
+  "ksar el kebir": [
+   "Ksar El Kébir",
+   "القصر الكبير"
+  ],
+  "chefchaouen": [
+   "Chefchaouen",
+   "شفشاون"
+  ],
+  "taroudant": [
+   "Taroudant",
+   "تارودانت"
+  ],
+  "khenifra": [
+   "Khénifra",
+   "خنيفرة"
+  ],
+  "tiznit": [
+   "Tiznit",
+   "تزنيت"
+  ],
+  "assoukhour assawda": [
+   "Roches Noires"
+  ]
+ },
+ "brand_aliases": {
+  "label vie": [
+   "labelvie"
+  ],
+  "aswak assalam": [
+   "aswak salam"
+  ]
+ },
+ "format_terms": {
+  "grocery": {
+   "fr": [
+    "épicerie",
+    "hanout"
+   ],
+   "ar": [
+    "مول الحانوت",
+    "حانوت"
+   ]
+  },
+  "dairy": {
+   "fr": [
+    "mahlaba"
+   ]
+  },
+  "spice": {
+   "fr": [
+    "attar"
+   ]
+  },
+  "5 dhs": {
+   "fr": [
+    "magasin 5 dirhams",
+    "5 DH"
+   ],
+   "ar": [
+    "5 دراهم"
+   ]
+  }
+ },
+ "channel_terms": {
+  "Traditional grocery": {
+   "fr": [
+    "hanout"
+   ],
+   "ar": [
+    "مول الحانوت"
+   ]
+  }
+ },
+ "corporate_terms": [
+  "ammc",
+  "masi"
+ ]
+}
