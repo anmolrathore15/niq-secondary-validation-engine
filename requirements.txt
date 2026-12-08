@@ -1,7 +1,7 @@
 streamlit==1.41.1
 pandas==2.2.3
 openpyxl==3.1.5
-xlrd==2.0.1
+xlrd==2.0.2
 pyarrow==18.1.0
 requests==2.32.3
 python-dotenv==1.0.1
@@ -11,5 +11,5 @@ pytest==8.3.4
 PyYAML>=6.0
 python-docx>=1.1
 python-pptx>=1.0
-truststore>=0.10
+truststore>=0.10.5
 babel>=2.16
