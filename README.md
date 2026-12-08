@@ -1,6 +1,6 @@
 # NIQ Secondary-Data Validation
 
-[![CI](https://github.com/anmolrathore15/niq-secondary-validation/actions/workflows/ci.yml/badge.svg)](https://github.com/anmolrathore15/niq-secondary-validation/actions/workflows/ci.yml)
+[![CI](https://github.com/anmolrathore15/niq-secondary-validation-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/anmolrathore15/niq-secondary-validation-engine/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![Status: proof of concept](https://img.shields.io/badge/status-proof%20of%20concept-orange)
 
